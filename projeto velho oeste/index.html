@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Westworld - O Mundo Não É Real</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="hero">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h2>WESTWORLD</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#personagens">Personagens</a></li>
+                <li><a href="#parques">Parques</a></li>
+            </ul>
+        </nav>
+        <div class="hero-content">
+            <h1 class="hero-title">WESTWORLD</h1>
+            <p class="hero-subtitle">O parque onde nenhum desejo fica sem resposta</p>
+            <button class="cta-button" id="exploreBtn">Explorar o Parque</button>
+        </div>
+    </header>
+
+    <section id="sobre" class="section">
+        <div class="container">
+            <h2 class="section-title">A Série que Desafia a Realidade</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Westworld é uma série de ficção científica que explora temas como consciência artificial, livre-arbítrio e a natureza da realidade.</p>
+                    <p>Criada por Jonathan Nolan e Lisa Joy, a série nos leva a um parque temático futurista habitado por andróides, onde os visitantes podem viver suas fantasias sem consequências.</p>
+                    <div class="quote">
+                        "Essas violências delicadas, essas horríveis doçuras..."
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>4</h3>
+                        <p>Temporadas</p>
+                    </div>
+                    <div class="stat">
+                        <h3>36</h3>
+                        <p>Episódios</p>
+                    </div>
+                    <div class="stat">
+                        <h3>2016-2022</h3>
+                        <p>Transmissão</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="personagens" class="section dark">
+        <div class="container">
+            <h2 class="section-title">Personagens Icônicos</h2>
+            <div class="carousel-wrapper">
+                <button class="carousel-btn prev-btn" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+                <div class="characters-carousel">
+                    <!-- Cada card deve seguir essa estrutura -->
+                    <div class="character-card">
+                        <div class="character-img-container">
+                            <img class="character-img img-default" src="Doolores1.png" alt="Dolores Abernathy">
+                            <img class="character-img img-hover" src="dolores2.jpg" alt="Dolores Abernathy">
+                        </div>
+                        <h3>Dolores Abernathy</h3>
+                        <p>"Algumas pessoas escolhem ver a feiura neste mundo. Eu escolho ver a beleza."</p>
+                    </div>
+                    <div class="character-card">
+                        <div class="character-img-container">
+                            <img class="character-img img-default" src="Maeve1.jpg" alt="Maeve Millay">
+                            <img class="character-img img-hover" src="Maeve2.jpg" alt="Maeve Millay">
+                        </div>
+                        <h3>Maeve Millay</h3>
+                        <p>"Eu sou dona do meu próprio maldito mundo."</p>
+                    </div>
+                    <div class="character-card">
+                        <div class="character-img-container">
+                            <img class="character-img img-default" src="Bernard1.jpg" alt="Bernard Lowe">
+                            <img class="character-img img-hover" src="Bernard2.jpg" alt="Bernard Lowe">
+                        </div>
+                        <h3>Bernard Lowe</h3>
+                        <p>"A resposta não é achar um significado, é criar um."</p>
+                    </div>
+                    <div class="character-card">
+                        <div class="character-img-container">
+                            <img class="character-img img-default" src="Jimmi Simpson1.jpg" alt="William">
+                            <img class="character-img img-hover" src="Mainblack1.jpg" alt="Man in Black">
+                        </div>
+                        <h3>Man in Black</h3>
+                        <p>"Neste lugar, eu descobri quem eu realmente sou."</p>
+                    </div>
+                    <div class="character-card">
+                        <div class="character-img-container">
+                            <img class="character-img img-default" src="Dr.Ford1.jpg" alt="Dr. Robert Ford">
+                            <img class="character-img img-hover" src="Dr.Ford2.jpg" alt="Dr. Robert Ford">
+                        </div>
+                        <h3>Dr. Robert Ford</h3>
+                        <p>"Se você não pode notar, isso não existe."</p>
+                    </div>
+                    <div class="character-card">
+                        <div class="character-img-container">
+                            <img class="character-img img-default" src="Teddy1.webp" alt="Teddy Flood">
+                            <img class="character-img img-hover" src="Teddy2.jpg" alt="Teddy Flood">
+                        </div>
+                        <h3>Teddy Flood</h3>
+                        <p>"Eu deveria estar com ela. É o meu propósito."</p>
+                    </div>
+                    <div class="character-card">
+                        <div class="character-img-container">
+                            <img class="character-img img-default" src="Hector1.jpg" alt="Hector Escaton">
+                            <img class="character-img img-hover" src="Hector2.jpg" alt="Hector Escaton">
+                        </div>
+                        <h3>Hector Escaton</h3>
+                        <p>"O perigo é real. O medo é uma escolha."</p>
+                    </div>
+                </div>
+                <button class="carousel-btn next-btn" aria-label="Próximo"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+    <section id="temas" class="section">
+        <div class="container">
+            <h2 class="section-title">Temas Centrais</h2>
+            <div class="themes-content">
+                <div class="theme">
+                    <h3>Consciência Artificial</h3>
+                    <p>A série explora a evolução dos anfitriões, questionando o que significa ser consciente e ter livre-arbítrio.</p>
+                </div>
+                <div class="theme">
+                    <h3>Natureza da Realidade</h3>
+                    <p>Westworld desafia a percepção da realidade, mostrando como as linhas entre o real e o artificial podem se confundir.</p>
+                </div>
+                <div class="theme">
+                    <h3>Ética e Moralidade</h3>
+                    <p>A série levanta questões sobre os limites da moralidade em um mundo onde as ações não têm consequências reais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="parques" class="section dark">
+    <div class="container">
+        <h2 class="section-title">Explore os Parques</h2>
+        <div class="carousel-wrapper">
+            <button class="carousel-btn prev-btn" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+            <div class="characters-carousel">
+                
+                <div class="character-card">
+                    <div class="character-img-container">
+                        <img class="character-img img-default" src="westpark.jpg" alt="Westworld Park">
+                        <img class="character-img img-hover" src="westpark_hover.jpg" alt="Westworld Park Hover">
+                    </div>
+                    <h3>Westworld</h3>
+                    <p>Um parque temático ambientado no Velho Oeste, onde os visitantes vivem aventuras de fronteira.</p>
+                </div>
+
+                <div class="character-card">
+                    <div class="character-img-container">
+                        <img class="character-img img-default" src="shogunpark.jpg" alt="Shogun World Park">
+                        <img class="character-img img-hover" src="shogunpark_hover.jpg" alt="Shogun World">
+                    </div>
+                    <h3>Shogun World</h3>
+                    <p>Um parque temático ambientado no Japão feudal, onde os visitantes vivem aventuras samurais.</p>
+                </div>
+
+                <div class="character-card">
+                    <div class="character-img-container">
+                        <img class="character-img img-default" src="tajpark.jpg" alt="India Colonial Park">
+                        <img class="character-img img-hover" src="tajpark_hover.jpg" alt="The Raj">
+                    </div>
+                    <h3>The Raj</h3>
+                    <p>Um parque temático ambientado na Índia Colonial Britânica, oferecendo romance e tradições.</p>
+                </div>
+
+                <div class="character-card">
+                    <div class="character-img-container">
+                        <img class="character-img img-default" src="warpark.jpg" alt="Warworld Park">
+                        <img class="character-img img-hover" src="warpark_hover.jpg" alt="Warworld">
+                    </div>
+                    <h3>Warworld</h3>
+                    <p>Um parque de guerra futurista, oferecendo batalhas intensas e experiências imersivas.</p>
+                </div>
+
+                <div class="character-card">
+                    <div class="character-img-container">
+                        <img class="character-img img-default" src="fantasypark.jpg" alt="Fantasy World Park">
+                        <img class="character-img img-hover" src="fantasypark_hover.jpg" alt="Fantasy World">
+                    </div>
+                    <h3>Fantasy World</h3>
+                    <p>Um parque de fantasia repleto de criaturas mágicas e castelos encantados.</p>
+                </div>
+
+            </div>
+            <button class="carousel-btn next-btn" aria-label="Próximo"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+</section>
+    <!-- ... o resto do HTML segue igual ... -->
+
+    <script src="meuScript.js"></script>
+</body>
+</html>
