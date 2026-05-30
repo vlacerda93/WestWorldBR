@@ -328,6 +328,72 @@ a:hover {
     transform: translateY(0);
 }
 
+/* Delos Theme Overrides */
+body.delos-mode {
+    background: #f5f5f7;
+    color: #1d1d1f;
+}
+body.delos-mode .navbar {
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+body.delos-mode .nav-links a {
+    color: #1d1d1f;
+}
+body.delos-mode .nav-links a:hover {
+    background: #0071e3;
+    color: white;
+}
+body.delos-mode .section.dark {
+    background: #e8e8ed;
+}
+body.delos-mode h1, body.delos-mode h2, body.delos-mode h3, body.delos-mode .quote, body.delos-mode .hero-title, body.delos-mode .nav-brand h2, body.delos-mode .footer p, body.delos-mode .character-card h3 {
+    color: #0071e3;
+    text-shadow: none;
+}
+body.delos-mode .cta-button {
+    background: #0071e3;
+}
+body.delos-mode .cta-button:hover {
+    background: #005bb5;
+    box-shadow: 0 5px 15px rgba(0, 113, 227, 0.4);
+}
+body.delos-mode .stat h3 {
+    background: #0071e3;
+}
+body.delos-mode .character-card {
+    background: white;
+    border-color: rgba(0, 113, 227, 0.3);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+body.delos-mode .character-card:hover {
+    border-color: #0071e3;
+    box-shadow: 0 0 24px rgba(0, 113, 227, 0.3);
+}
+body.delos-mode .character-card p {
+    color: #555;
+}
+body.delos-mode .carousel-btn {
+    background: rgba(0, 113, 227, 0.7);
+}
+body.delos-mode .carousel-btn:hover {
+    background: #0071e3;
+}
+body.delos-mode .about-text p, body.delos-mode .stat p {
+    color: #444;
+}
+body.delos-mode .footer {
+    background: #e8e8ed;
+}
+body.delos-mode .social-btn {
+    color: #1d1d1f;
+    border-color: #0071e3;
+}
+body.delos-mode .social-btn:hover {
+    background: #0071e3;
+    color: white;
+}
+
 @media (max-width:1000px) {
     .about-content { flex-direction: column; text-align: center; gap:2rem;}
     .about-stats { align-items: center;}

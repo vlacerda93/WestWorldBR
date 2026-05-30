@@ -67,4 +67,24 @@ document.addEventListener('DOMContentLoaded', function () {
     revealElements.forEach(el => {
         revealOnScroll.observe(el);
     });
+
+    // Theme Toggle Logic
+    const themeToggleBtn = document.getElementById('themeToggle');
+    if (themeToggleBtn) {
+        if (localStorage.getItem('theme') === 'delos') {
+            document.body.classList.add('delos-mode');
+            themeToggleBtn.innerText = 'WestWorld Mode';
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            document.body.classList.toggle('delos-mode');
+            if (document.body.classList.contains('delos-mode')) {
+                localStorage.setItem('theme', 'delos');
+                themeToggleBtn.innerText = 'WestWorld Mode';
+            } else {
+                localStorage.setItem('theme', 'dark');
+                themeToggleBtn.innerText = 'Delos Mode';
+            }
+        });
+    }
 });
