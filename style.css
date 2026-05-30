@@ -281,6 +281,17 @@ a:hover {
     color: white;
 }
 
+/* Scroll Reveal Animations */
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease-out;
+}
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
 @media (max-width:1000px) {
     .about-content { flex-direction: column; text-align: center; gap:2rem;}
     .about-stats { align-items: center;}
